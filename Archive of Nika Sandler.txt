@@ -451,80 +451,80 @@ have been deposited in multiple long-term systems:
 – Software Heritage
 
   Software Heritage Origin: https://github.com/nika-sandler/nika-sandlers-spore-archive
-  Software Heritage SWHID: swh:1:dir:496c7d6daaff1d42d1f699be5aa444e56ff6cb6d
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/496c7d6daaff1d42d1f699be5aa444e56ff6cb6d
+  Software Heritage SWHID: swh:1:rev:8ac756518ffde179df3c7b5191587f502e2c22e0
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/8ac756518ffde179df3c7b5191587f502e2c22e0/
 
   Software Heritage Origin: https://github.com/nika-sandler/my-nonhuman-friends
-  Software Heritage SWHID: swh:1:dir:c63dc7c3f4b11d69ca223301639009c2d84a1d1f
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/c63dc7c3f4b11d69ca223301639009c2d84a1d1f
+  Software Heritage SWHID: swh:1:rev:3736c876df40071e899b5b3449b97365a495114b/
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/3736c876df40071e899b5b3449b97365a495114b/
 
   Software Heritage Origin: https://github.com/nika-sandler/my-nonhuman-friends-2
-  Software Heritage SWHID: swh:1:dir:76b3478a2e878413e767380b0a932692bc4fa9f8
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/76b3478a2e878413e767380b0a932692bc4fa9f8
+  Software Heritage SWHID: swh:1:rev:24e71af6171d50e7db089a88f83ca1696fb540a2
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/24e71af6171d50e7db089a88f83ca1696fb540a2/
 
   Software Heritage Origin: https://github.com/nika-sandler/photobook-my-nonhuman-friends
-  Software Heritage SWHID: swh:1:dir:9bff0badd81c958cd37fe10b97339c6bf8f5d4ed
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/9bff0badd81c958cd37fe10b97339c6bf8f5d4ed
+  Software Heritage SWHID: swh:1:rev:c1f6a75bb9835983dc71454ea7349e0621371eba/
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/c1f6a75bb9835983dc71454ea7349e0621371eba/
 
   Software Heritage Origin: https://github.com/nika-sandler/TIFF-My-Nonhuman-Friends
-  Software Heritage SWHID: swh:1:dir:627dcd8fd762d63b63cbc8030da3041e4b0671f5
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/627dcd8fd762d63b63cbc8030da3041e4b0671f5
+  Software Heritage SWHID: swh:1:rev:f46ed47eb7c50e5e8439d4520c44edbb642c101a
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/f46ed47eb7c50e5e8439d4520c44edbb642c101a/
 
   Software Heritage Origin: https://github.com/nika-sandler/a-history-of-teeth
-  Software Heritage SWHID: swh:1:dir:1c340eec14121074b1dbd9837de39260fd302687
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/1c340eec14121074b1dbd9837de39260fd302687
+  Software Heritage SWHID: swh:1:rev:434ea2fb91f6437c8447d4252a39d796cd171c4b
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/434ea2fb91f6437c8447d4252a39d796cd171c4b/
 
   Software Heritage Origin: https://github.com/nika-sandler/TIFF-A-History-of-Teeth
-  Software Heritage SWHID: swh:1:dir:d062203986fad5ef564aab0d531f28b9d56b7593
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/d062203986fad5ef564aab0d531f28b9d56b7593
+  Software Heritage SWHID: swh:1:rev:20fbb08dfb2b37e27c49973263ee51205c51a551
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/20fbb08dfb2b37e27c49973263ee51205c51a551/
 
   Software Heritage Origin: https://github.com/nika-sandler/mycophilia
-  Software Heritage SWHID: swh:1:dir:a57faae0415015a05a6bc8cfb91e990e2f386827
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/a57faae0415015a05a6bc8cfb91e990e2f386827
+  Software Heritage SWHID:swh:1:rev:e2f687df313f1f3e9a6af75eee220e0a0dd190d3/
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/e2f687df313f1f3e9a6af75eee220e0a0dd190d3/
 
   Software Heritage Origin: https://github.com/nika-sandler/TIFF-Mycophilia
-  Software Heritage SWHID: swh:1:dir:89a943a1879aee37371029e9f4846ad9ef7e4dab
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/89a943a1879aee37371029e9f4846ad9ef7e4dab
+  Software Heritage SWHID: swh:1:rev:f1ce2a040e373c075528dfa521b954fb773618e5/
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/f1ce2a040e373c075528dfa521b954fb773618e5/
 
   Software Heritage Origin: https://github.com/nika-sandler/plant-and-human-pain
-  Software Heritage SWHID: swh:1:dir:82740d96b3abbb74ac672db388dcf79aaaeeddd2
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/82740d96b3abbb74ac672db388dcf79aaaeeddd2
+  Software Heritage SWHID: swh:1:rev:570e59467ecc9189ebb6a140d0c04d951f208519
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/570e59467ecc9189ebb6a140d0c04d951f208519/
 
   Software Heritage Origin: https://github.com/nika-sandler/TIFF-Plant-and-Human-Pain
-  Software Heritage SWHID: swh:1:dir:b196083d96462edaf00d802bc37e860dec06e9cf
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/b196083d96462edaf00d802bc37e860dec06e9cf
+  Software Heritage SWHID: swh:1:rev:f5299e79ec51ffd8ee9421fcdd50b0174f164f78
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/f5299e79ec51ffd8ee9421fcdd50b0174f164f78/
 
   Software Heritage Origin: https://github.com/nika-sandler/sensored
-  Software Heritage SWHID: swh:1:dir:e6ac98aa1a94547038eaa57f5826f6238fe394f9
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/e6ac98aa1a94547038eaa57f5826f6238fe394f9
+  Software Heritage SWHID: swh:1:rev:f14996880fda17ddd4e45e8c390ac514db87cb46
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/f14996880fda17ddd4e45e8c390ac514db87cb46/
 
   Software Heritage Origin: https://github.com/nika-sandler/the-ancient-depths
-  Software Heritage SWHID: swh:1:dir:1e6b6e2173ce36264f803635d63c3692fb16e3b6
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/1e6b6e2173ce36264f803635d63c3692fb16e3b6
+  Software Heritage SWHID: swh:1:rev:83f73af491ff2a41ecd15b6a70043788a16acb70
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/83f73af491ff2a41ecd15b6a70043788a16acb70/
 
   Software Heritage Origin: https://github.com/nika-sandler/TIFF-The-Ancient-Depths
-  Software Heritage SWHID: swh:1:dir:613535f0cf7df7d1bc62dcff5b453aabfffc2bf1
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/613535f0cf7df7d1bc62dcff5b453aabfffc2bf1
+  Software Heritage SWHID: swh:1:rev:7a51e65929d4473fc3e695f6f02f219b5742a6b1
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/7a51e65929d4473fc3e695f6f02f219b5742a6b1/
 
   Software Heritage Origin: https://github.com/nika-sandler/the-black-sun
-  Software Heritage SWHID: swh:1:dir:7f6e0089988dab712bfe308b69b1cb5688eaf2cc
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/7f6e0089988dab712bfe308b69b1cb5688eaf2cc
+  Software Heritage SWHID: swh:1:rev:3018e29bcd2976fe248ca6bfa502d19b2d947a44
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/3018e29bcd2976fe248ca6bfa502d19b2d947a44/
 
   Software Heritage Origin: https://github.com/nika-sandler/TIFF-The-Black-Sun
-  Software Heritage SWHID: swh:1:dir:f6144f3a44a7ef2f5826f10530125f24686340ac
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/f6144f3a44a7ef2f5826f10530125f24686340ac
+  Software Heritage SWHID: swh:1:rev:f9c90baa85b8f40ba083f20c38a166984557e7d5/
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/f9c90baa85b8f40ba083f20c38a166984557e7d5/
 
   Software Heritage Origin: https://github.com/nika-sandler/the-world-of-hedonia
-  Software Heritage SWHID: swh:1:dir:3ac860228a686ae8c96bf08c59739b6b8cb83f1b
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/3ac860228a686ae8c96bf08c59739b6b8cb83f1b
+  Software Heritage SWHID: swh:1:rev:128a4a1c38a32ba130d1cc008097d95bc87c3a0c
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/128a4a1c38a32ba130d1cc008097d95bc87c3a0c/
 
   Software Heritage Origin: https://github.com/nika-sandler/TIFF-The-World-of-Hedonia
-  Software Heritage SWHID: swh:1:dir:87b466098c13e25580e72be850a0348585e7c533
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/87b466098c13e25580e72be850a0348585e7c533
+  Software Heritage SWHID: swh:1:rev:91f972ee6baf9a7058bd863685ed3f970a95e71f
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/91f972ee6baf9a7058bd863685ed3f970a95e71f/
 
   Software Heritage Origin: https://github.com/nika-sandler/nika-sandler.github.io
-  Software Heritage SWHID: swh:1:dir:d3651bea4216abf87add784f4c6c8483d9d649f2
-  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/directory/d3651bea4216abf87add784f4c6c8483d9d649f2
+  Software Heritage SWHID: swh:1:rev:3c6844fa326c1c7b290b5c6613def12109e35823 
+  Software Heritage Snapshot: https://archive.softwareheritage.org/browse/revision/3c6844fa326c1c7b290b5c6613def12109e35823/ 
 
 
 – Rhizome Conifer
